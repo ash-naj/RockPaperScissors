@@ -1,0 +1,55 @@
+body {
+    background-color: #121216;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+.items {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+.paper-img, .rock-img, .scissors-img{
+    width:180px;
+    height: 250px;
+}
+.paper-container, .rock-container, .scissors-container {
+    cursor: pointer;
+}
+
+.result_container{
+    margin : 30px;
+    padding: 20px;
+    display : flex;
+    flex-direction: row;
+    align-self: stretch;
+    gap : 80px;
+}
+
+.result{
+    visibility: hidden;
+    color : #f472b6;
+    text-align: center;
+}
+
+.log, .result_container::after {
+    flex: 1;
+    min-width: 0;
+}
+
+.result_container::after {
+    content : "";
+}
+
+.log{
+    text-align: right;
+    list-style-position: inside ;
+    color : darkcyan;
+    visibility: hidden;
+    max-height: 112px;
+    overflow-y: auto;
+    padding-right: 10px;
+}
