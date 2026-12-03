@@ -4,7 +4,7 @@ A small browser game against the computer, built to learn how JavaScript interac
 
 Pick paper, rock or scissors. The result appears in the middle, with a scrollable log of earlier rounds on the left.
 
-To play, open `index.html` in a browser.
+**[Play it here](https://ash-naj.github.io/RockPaperScissors/)**, or open `index.html` in a browser.
 
 ## Demo
 
